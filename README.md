@@ -65,3 +65,30 @@ Provided is the source .klc file. The steps for installation are as follows:
 - `J + U` also tying `Ў`. I originally had this, but I removed it because I thought the redundancy unnecessary.
 - Symbols from other Cyrillic scripts (Old Church Slavonic? Bulgarian? Serbian? Aleut?); I limited myself to Ukrainian and Belarusian because they're the only Cyrillic scripts besides Russian that I personally have to work with; it'd be an interesting experiment. The diaresis deadkey on the standard Russian Mnemonic keyboard allegedly can type a whole bunch of stuff, but I've never been able to get it to work.
 - I could further modify the Russian Mnemonic to make the non-letter keys i.e. `;` align with the regular English keyboard.
+
+### Full Key Combination List
+
+Note that for letters, pressing shift will you get a capital form (e.g. `Ctrl + Alt + W` gives `ў`, and `Shift + Ctrl + Alt + W` gives `Ў`).
+
+| Key Combination (on English Keyboard) | Resultant Characters |
+|---------------------------------------|----------------------|
+| `J + A` | `Я` |
+| `J + E` | `Э` |
+| `J + O` | `Ё` |
+| `J + U` | `Ю` |
+| `J + I` | `І` |
+| `J + W` | `Ў` |
+| `J + J` | `Ї` |
+| `J + Z` | `Є` |
+| `S + H` | `Ш` |
+| `S + C` | `Щ` |
+| `C + H` | `Ч` |
+| `C + G` | `Ґ` |
+| `Ctrl + Alt + 8` | `₽` |
+| `Shift + Ctrl + Alt + 8` | `₴` |
+| `Ctrl + Alt + I` | `І` |
+| `Ctrl + Alt + J` | `Ї` |
+| `Ctrl + Alt + W` | `Ў` |
+| `Ctrl + Alt + E` | `Є` (**BROKEN!**) |
+| `Ctrl + Alt + G` | `Ґ` |
+| `Ctrl + Alt + '` | `’` |
