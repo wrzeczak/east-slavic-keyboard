@@ -1,8 +1,8 @@
 # East Slavic Mnemonic Keyboard
 
-<img width="1230" height="427" alt="image" src="https://github.com/user-attachments/assets/d8fa8273-dbe6-4dd0-9fae-0ce0de73f0f7" />
+<img width="1234" height="430" alt="image" src="https://github.com/user-attachments/assets/cd625afd-a8b7-4f8e-9796-ea4c94b02017" />
 
-[Image made with this website](https://www.keyboard-layout-editor.com)
+<sub>[Image made with this website](https://www.keyboard-layout-editor.com). Grey keys are deadkeys (see below).</sub>
 
 A mnemonic keyboard for typing Russian, Belarusian, and Ukrainian. Expands on the Russian Mnemonic keyboard standard in Windows to enable typing the characters unique in the Belarusian and Ukrainian alphabets, so someone who has to work with all three languages (like me) doesn't need to switch keyboards and retains the convenience of the mnemonic keyboard.
 
