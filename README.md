@@ -62,7 +62,6 @@ Provided is the source .klc file. The steps for installation are as follows:
 - `J + Y` typing `И`. This would complete the set between Ukrainian and Russian: `J : I : Y :: Й : И : Ы :: Ї : І : И`. But I didn't think about it until I wrote the README since it's redundant.
 - I could try harder to fix the `Є` Alt-combination not working.
 - Hookers and blow.
-- `J + U` also tying `Ў`. I originally had this, but I removed it because I thought the redundancy unnecessary.
 - Symbols from other Cyrillic scripts (Old Church Slavonic? Bulgarian? Serbian? Aleut?); I limited myself to Ukrainian and Belarusian because they're the only Cyrillic scripts besides Russian that I personally have to work with; it'd be an interesting experiment. The diaresis deadkey on the standard Russian Mnemonic keyboard allegedly can type a whole bunch of stuff, but I've never been able to get it to work.
 - I could further modify the Russian Mnemonic to make the non-letter keys i.e. `;` align with the regular English keyboard.
 
